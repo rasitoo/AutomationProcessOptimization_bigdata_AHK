@@ -1,0 +1,56 @@
+{
+  "fecha_evaluacion": "2026-02-17T16:19:38.684075",
+  "modelo": "gpt-4o-mini",
+  "tipo_agente": "ReAct Agent con MCP Integration",
+  "servidor_mcp": "math_server.py (FastMCP)",
+  "herramientas_adicionales": [
+    "DuckDuckGoSearch"
+  ],
+  "resultados_individuales": [
+    {
+      "pregunta": "Calcula el factorial de 5 y luego multiplícalo por 3. ¿Cuál es el resultado?",
+      "respuesta": "Error: fileno",
+      "herramientas_usadas": [],
+      "uso_mcp": false,
+      "uso_search": false,
+      "tokens_totales": 0,
+      "tokens_prompt": 0,
+      "tokens_completion": 0,
+      "exito": false,
+      "timestamp": "2026-02-17T16:19:38.535378"
+    },
+    {
+      "pregunta": "¿Cuáles son las últimas noticias sobre inteligencia artificial en 2026?",
+      "respuesta": "Error: fileno",
+      "herramientas_usadas": [],
+      "uso_mcp": false,
+      "uso_search": false,
+      "tokens_totales": 0,
+      "tokens_prompt": 0,
+      "tokens_completion": 0,
+      "exito": false,
+      "timestamp": "2026-02-17T16:19:38.586767"
+    },
+    {
+      "pregunta": "¿Cuál es la capital de Francia y cuántos habitantes tiene aproximadamente?",
+      "respuesta": "Error: fileno",
+      "herramientas_usadas": [],
+      "uso_mcp": false,
+      "uso_search": false,
+      "tokens_totales": 0,
+      "tokens_prompt": 0,
+      "tokens_completion": 0,
+      "exito": false,
+      "timestamp": "2026-02-17T16:19:38.635489"
+    }
+  ],
+  "estadisticas": {
+    "total_tokens": 0,
+    "promedio_tokens": 0.0,
+    "total_coste_usd": 0,
+    "promedio_coste_usd": 0.0,
+    "tasa_exito": 0.0,
+    "usos_mcp": 0,
+    "usos_search": 0
+  }
+}
